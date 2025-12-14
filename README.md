@@ -29,10 +29,11 @@ Options:
 - --fit _fn_: function to fit
 - --print -p: Print generated code. Data used for this code is saved in another file (data.txt)
 - --save _filename_: Save fig into _filename_
-- --title -t _title_
-- --axis, --xaxis, --yaxis
-- --lims, --xlim, --ylim
-- --legend: Display as much legend as curves
+- --graph -g: options related to graph
+  - title
+  - axis, xaxis, yaxis
+  - lims, xlim, ylim
+  - legend: Display as much legend as curves
 
 ### Aggregate
 

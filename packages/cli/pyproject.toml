@@ -3,7 +3,13 @@ name = "cli"
 version = "0.1.0"
 description = "CLI tool using uv workspaces"
 requires-python = ">=3.12"
-dependencies = ["typer", "rich"]
+dependencies = [
+    "typer",
+    "rich",
+    "matplotlib>=3.10.7",
+    "numpy>=2.3.4",
+    "scipy>=1.16.3",
+]
 
 [project.scripts]
 cli = "cli.main:main"

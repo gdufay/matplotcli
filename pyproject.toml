@@ -12,3 +12,9 @@ plot-lib = { workspace = true }
 
 [tool.uv.workspace]
 members = ["packages/*"]
+
+[dependency-groups]
+dev = [
+    "pytest>=9.0.2",
+    "pytest-coverage>=0.0",
+]
